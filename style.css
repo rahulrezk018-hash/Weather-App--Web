@@ -1,0 +1,376 @@
+body{
+    background: linear-gradient(to right,#3B92FF,#A3D7FF);
+    font-family:arial,sans-serif;
+}
+
+.input{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:15px;
+    margin-top:4vh;
+}
+.box-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:4vh;
+}
+
+.box{
+    background:#FFFFFF26;
+    width:500px;
+    border-radius:20px;
+    padding:34px;
+    height:auto;
+    backdrop-filter: blur(2px);
+}
+.input-box{
+    background:white;
+    opacity:70%;
+    color:black;
+    padding:20px 20px;
+    border:none;
+    font-size:23px;
+    margin:20px;
+    width:500px;
+    border-radius:20px;
+}
+.input button{
+    background:#31D08B;
+    color:white;
+    padding:18px;
+    font-size:28px;
+    border-radius:29px;
+    border:none;
+}
+.input button:hover{
+    background:#45C4FE;
+}
+.title h4{
+    font-size:60px;
+    color:#FFFFFF;
+    text-align:center;
+    margin:0;
+}
+.title h4 i{
+    color:#C8FF00CC;
+}
+.title p{
+    font-size:34px;
+    text-align:center;
+}
+.title p i{
+    color:#FFDF00;
+}
+.temprature {
+    margin:80px;
+}
+.temprature h1{
+    font-size:70px;
+    text-align:center;
+    color:white;
+}
+.temprature h1 i{
+    color:#FFDF00;
+}
+.hum{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:80px;
+}
+.hum{
+    font-size:34px;
+    color:white;
+}
+.humadity{
+    font-size:34px;
+    color: black;
+    text-align:center;
+}
+.humadity h5{
+    font-size:40px;
+    color:white;
+     margin:0;
+}
+.img-rain{
+    display:flex;
+    justify-content:center;
+}
+.img-rain img{
+    width:300px;
+    text-align:center;
+    margin:0;
+    border-radius:50%;
+    color:blue;
+}
+.rain{
+    background: linear-gradient(to right,#7F9099,#5F6F77);
+}
+.cloud{
+    background: linear-gradient(to right,#859DAB,#82AABDD6);
+    
+}
+.clear{
+    background: linear-gradient(to right,#70C2F7,#92C9FF );
+}
+.img-src{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.img-src img{
+    width:280px;
+    margin-top:7vh;
+}
+/* --- BACKGROUND & CONTAINER --- */
+/* By Default saare animation containers ko chhupa do */
+/*Mobile --Responsive*/
+@media (max-width:767px){
+    .input{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:5px;
+    margin-top:4vh;
+}
+.box-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:4vh;
+}
+
+.box{
+    background:#FFFFFF26;
+    width:200px;
+    border-radius:20px;
+    padding:34px;
+    height:220px;
+    backdrop-filter: blur(2px);
+}
+.input-box{
+    background:white;
+    opacity:70%;
+    color:black;
+    padding:9px 20px;
+    border:none;
+    font-size:13px;
+    margin:20px;
+    width:200px;
+    border-radius:20px;
+}
+.input button{
+    background:#31D08B;
+    color:white;
+    padding:8px;
+    font-size:12px;
+    border-radius:29px;
+    border:none;
+}
+.input button:hover{
+    background:#45C4FE;
+}
+.title h4{
+    font-size:20px;
+    color:#FFFFFF;
+    text-align:center;
+    margin:0;
+}
+.title h4 i{
+    color:#C8FF00CC;
+}
+.title p{
+    font-size:18px;
+    text-align:center;
+}
+.title p i{
+    color:#FFDF00;
+}
+.temprature {
+    margin:28px;
+}
+.temprature h1{
+    font-size:25px;
+    text-align:center;
+    color:white;
+}
+.temprature h1 i{
+    color:#FFDF00;
+}
+.hum{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:22px;
+}
+.hum{
+    font-size:14px;
+    color:white;
+}
+.humadity{
+    font-size:13px;
+    color: black;
+    text-align:center;
+}
+.humadity h5{
+    font-size:13px;
+    color:white;
+     margin:0;
+}
+.img-rain{
+    display:flex;
+    justify-content:center;
+}
+.img-rain img{
+    width:200px;
+    text-align:center;
+    margin:0;
+    border-radius:50%;
+    color:blue;
+}
+.rain{
+    background: linear-gradient(to right,#7F9099,#5F6F77);
+}
+.cloud{
+    background: linear-gradient(to right,#859DAB,#82AABDD6);
+    
+}
+.clear{
+    background: linear-gradient(to right,#70C2F7,#92C9FF );
+}
+.img-src{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.img-src img{
+    width:140px;
+    margin-top:7vh;
+}
+}
+/*Laptop --Responsive*/
+@media (min-width:1200px){
+    .input{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:15px;
+    margin-top:4vh;
+}
+.box-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:4vh;
+}
+
+.box{
+    background:#FFFFFF26;
+    width:50%;
+    border-radius:20px;
+    padding:34px;
+    height:900px;
+    backdrop-filter: blur(2px);
+}
+.input-box{
+    background:white;
+    opacity:70%;
+    color:black;
+    padding:40px 40px;
+    border:none;
+    font-size:40px;
+    margin:20px;
+    width:900px;
+    border-radius:20px;
+}
+.input button{
+    background:#31D08B;
+    color:white;
+    padding:48px;
+    font-size:40px;
+    border-radius:29px;
+    border:none;
+}
+.input button:hover{
+    background:#45C4FE;
+}
+.title h4{
+    font-size:87px;
+    color:#FFFFFF;
+    text-align:center;
+    margin:0;
+}
+.title h4 i{
+    color:#C8FF00CC;
+}
+.title p{
+    font-size:45px;
+    text-align:center;
+}
+.title p i{
+    color:#FFDF00;
+}
+.temprature {
+    margin:80px;
+}
+.temprature h1{
+    font-size:98px;
+    text-align:center;
+    color:white;
+}
+.temprature h1 i{
+    color:#FFDF00;
+}
+.hum{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:80px;
+}
+.hum{
+    font-size:84px;
+    color:white;
+}
+.humadity{
+    font-size:84px;
+    color: black;
+    text-align:center;
+}
+.humadity h5{
+    font-size:86px;
+    color:white;
+     margin:0;
+}
+.img-rain{
+    display:flex;
+    justify-content:center;
+}
+.img-rain img{
+    width:600px;
+    text-align:center;
+    margin:0;
+    border-radius:50%;
+    color:blue;
+}
+.rain{
+    background: linear-gradient(to right,#7F9099,#5F6F77);
+}
+.cloud{
+    background: linear-gradient(to right,#859DAB,#82AABDD6);
+    
+}
+.clear{
+    background: linear-gradient(to right,#70C2F7,#92C9FF );
+}
+.img-src{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.img-src img{
+    width:500px;
+    margin-top:7vh;
+}
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Weather App</title>
+  
+  <!-- HTML -->
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="input">
+<input class="input-box" id="search" type="search"placeholder="Enter Your City...">
+<button onclick="searchWeather()">Search</button>
+  </div>
+  
+<br>
+<div class="img-rain">
+<img id="img-weather"src="weather.png">
+</div>
+<br>
+<div class="box-center">
+<div class="box" id="weatherCard">
+<div class="title">
+<h4 id="cityname"><i class="fa-solid fa-location-dot"></i>Search Your City</h4>
+<p id="clear"><i class="fa-solid fa-sun"></i></p>
+</div>
+<br>
+<div class="temprature">
+<h1 id="temp"> <i class="fa-solid fa-temperature-half"></i> °C</h1>
+</div>
+<div class="hum">
+  <div class="humadity">
+<h5 id="humidity">00%</h5>
+<p><i class="fa-solid fa-droplet"></i> Humidity</p>
+</div>
+<div class="humadity">
+<h5 id="wind">00 km/h</h5>
+<p><i class="fa-solid fa-wind"></i> Wind Speed</p>
+</div>
+</div>
+</div>
+</div>
+<div class="img-src">
+<img id="img2"src="think.png">
+</div>
+</body>
+<!--Java Script -->
+
+
+<!--JS Customize -->
+<script src="main.js"></script>
+</html>
